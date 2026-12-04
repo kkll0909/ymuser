@@ -3,7 +3,7 @@
 悦美外卖（YmFood / GS 外卖）**用户端** uni-app 项目，基于 **Vue 3**，支持 H5 / App / 微信小程序多端，中越双语（中文 · Tiếng Việt）。
 
 > 配套项目：商家端 / 骑手端 / 管理后台（另见对应仓库）。
-> 接口文档权威版本：`api.html`（或线上 `b.roy.com/api.html`）。
+> 接口文档权威版本：`docs/api.html`（或线上 `b.roy.com/api.html`）。
 
 ## 功能模块
 
@@ -44,7 +44,7 @@
 ├── main.js              # Vue 3 createSSRApp 入口
 ├── manifest.json        # 应用配置（AppID、多端、权限、推送）
 ├── pages.json           # 页面路由与导航栏配置
-└── api.html             # 接口文档（HTML 导出副本）
+└── docs/                # 文档（仅本地存放，不随仓库上传，见 .gitignore）
 ```
 
 ## 环境要求
@@ -102,6 +102,8 @@ FCM 配置在 `static/firebase-messaging-sw.js` 顶部 `FIREBASE_CONFIG`，替�
 
 ## 相关文档
 
-- `api.html` — 接口文档（本地副本，权威版在 `b.roy.com/api.html`）
-- `TEST_REPORT_*.md` / `CODE_REVIEW_*.md` / `REVIEW YM *.md` — 测试报告与评审记录
-- `IM_FRONTEND_INTEGRATION.md` / `NOTIFICATION_IMPLEMENTATION_DELIVERY.md` — IM 与通知落地说明
+以下文档仅本地保存于 `docs/` 目录，已加入 `.gitignore`，不会上传到仓库：
+
+- `docs/api.html` — 接口文档（本地副本，权威版在 `b.roy.com/api.html`）
+- `docs/TEST_REPORT_*.md` / `docs/CODE_REVIEW_*.md` / `docs/REVIEW YM *.md` — 测试报告与评审记录
+- `docs/IM_FRONTEND_INTEGRATION.md` / `docs/NOTIFICATION_IMPLEMENTATION_DELIVERY.md` — IM 与通知落地说明
