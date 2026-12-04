@@ -4,3 +4,4 @@ unpackage/
 .DS_Store
 docs/
 CLAUDE.md
+.claude/settings.local.json
